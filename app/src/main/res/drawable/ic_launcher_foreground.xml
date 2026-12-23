@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group>
+        <clip-path android:pathData="M 32,31 Q 32,24 38.5,27.5 L 80,50.5 Q 86,54 80,57.5 L 38.5,80.5 Q 32,84 32,77 Z" />
+
+        <!-- Outer Deep Navy Play Triangle -->
+        <path
+            android:fillColor="#092456"
+            android:pathData="M 32,31 Q 32,24 38.5,27.5 L 80,50.5 Q 86,54 80,57.5 L 38.5,80.5 Q 32,84 32,77 Z" />
+
+        <!-- Inner Bright Orange Fill -->
+        <path
+            android:fillColor="#FF8200"
+            android:pathData="M 38,34.5 Q 38,30.5 41.8,32.5 L 73.5,50.5 Q 77.5,53 73.5,55.5 L 41.8,73.5 Q 38,75.5 38,71.5 Z" />
+
+        <!-- White Mountain Contour Separation -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M 30,66.5 L 45.5,53 L 51,57.5 L 59,47.5 L 74,61 L 74,86 L 30,86 Z" />
+
+        <!-- Deep Navy Mountain Range -->
+        <path
+            android:fillColor="#092456"
+            android:pathData="M 30,71 L 45.5,57.5 L 51,62 L 59,52 L 74,65.5 L 74,86 L 30,86 Z" />
+
+        <!-- Peak Ridge Highlight -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M 59,52 L 56,60 L 60,58.5 L 62.5,63 Z" />
+    </group>
+</vector>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Alpine Navy Banner Background -->
+    <path
+        android:fillColor="#05132E"
+        android:pathData="M0,0 H320 V180 H0 Z" />
+
+    <!-- Subtle Top/Bottom Summit Orange Accent Bars -->
+    <path
+        android:fillColor="#FF8200"
+        android:pathData="M0,0 H320 V4 H0 Z" />
+    <path
+        android:fillColor="#092456"
+        android:pathData="M16,16 H304 V164 H16 Z" />
+
+    <!-- White Rounded Emblem Card -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M 62,48 L 122,48 Q 134,48 134,60 L 134,120 Q 134,132 122,132 L 62,132 Q 50,132 50,120 L 50,60 Q 50,48 62,48 Z" />
+
+    <!-- SuritTV Play-Mountain Mark -->
+    <group
+        android:translateX="60"
+        android:translateY="58">
+        <clip-path android:pathData="M 10,11 Q 10,4 16.5,7.5 L 56,28.5 Q 62,32 56,35.5 L 16.5,56.5 Q 10,60 10,53 Z" />
+        <path
+            android:fillColor="#092456"
+            android:pathData="M 10,11 Q 10,4 16.5,7.5 L 56,28.5 Q 62,32 56,35.5 L 16.5,56.5 Q 10,60 10,53 Z" />
+        <path
+            android:fillColor="#FF8200"
+            android:pathData="M 16,14.5 Q 16,10.5 19.8,12.5 L 49.5,28.5 Q 53.5,31 49.5,33.5 L 19.8,49.5 Q 16,51.5 16,47.5 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M 8,44 L 23.5,31 L 29,35.5 L 37,25.5 L 52,39 L 52,62 L 8,62 Z" />
+        <path
+            android:fillColor="#092456"
+            android:pathData="M 8,48.5 L 23.5,35.5 L 29,40 L 37,30 L 52,43.5 L 52,62 L 8,62 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M 37,30 L 34,38 L 38,36.5 L 40.5,41 Z" />
+    </group>
+
+    <!-- Stylized "TV" Accent Badge on Right -->
+    <path
+        android:fillColor="#FF8200"
+        android:pathData="M 156,70 L 210,70 Q 218,70 218,78 L 218,102 Q 218,110 210,110 L 156,110 Q 148,110 148,102 L 148,78 Q 148,70 156,70 Z" />
+    <!-- T -->
+    <path
+        android:fillColor="#05132E"
+        android:pathData="M 160,79 H 180 V 84 H 172.5 V 101 H 167.5 V 84 H 160 Z" />
+    <!-- V -->
+    <path
+        android:fillColor="#05132E"
+        android:pathData="M 184,79 H 189.5 L 195,94.5 L 200.5,79 H 206 L 197.5,101 H 192.5 Z" />
+
+    <!-- Signal Bars Decoration -->
+    <path
+        android:fillColor="#FF8200"
+        android:pathData="M 234,96 H 242 V 108 H 234 Z" />
+    <path
+        android:fillColor="#FF8200"
+        android:pathData="M 248,88 H 256 V 108 H 248 Z" />
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M 262,78 H 270 V 108 H 262 Z" />
+</vector>

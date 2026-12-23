@@ -1,0 +1,44 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Generated & Gradle build caches
+bin/
+gen/
+out/
+release/
+.gradle/
+build/
+app/build/
+
+# Local machine configuration (Android SDK path)
+local.properties
+
+# Signing keys & secrets
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+.env
+
+# Android Studio / IntelliJ IDE files
+*.iml
+.idea/
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS, Editor & Patch backups
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.bak
+
+# Local test playlists
+*.m3u
+*.m3u8
